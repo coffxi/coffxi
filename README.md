@@ -207,10 +207,6 @@ Proyecto académico desarrollado en Kotlin.
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=coffxi&show_icons=true&hide_border=true&bg_color=F1E8C1&title_color=BD5D5E&text_color=68743D&icon_color=D1739B&rank_icon=github" alt="Estadísticas de GitHub"/>
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=coffxi&layout=compact&hide_border=true&bg_color=F1E8C1&title_color=BD5D5E&text_color=68743D" alt="Lenguajes más utilizados"/>
-
 </div>
 
 ---
@@ -228,12 +224,3 @@ Estoy abierta a aprender, compartir conocimientos y colaborar en proyectos que r
 
 ---
 
-<div align="center">
-
-### 🌷 Gracias por visitar mi perfil 🌷
-
-*Curiosity leads to ideas. Creativity turns them into code.*
-
-**Made with ♡ by coffxi**
-
-</div>
