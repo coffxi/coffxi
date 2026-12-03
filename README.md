@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="./banner-coffxi.png" width="100%" alt="Ximena - Developer Banner"/>
+<img src="Banner tecnológico floral en tonos pastel.png" width="100%" alt="Ximena - Developer Banner"/>
 
 # Hola, soy Ximena ♡
 
