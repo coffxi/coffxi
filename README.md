@@ -3,7 +3,7 @@
 
 <img src="Banner tecnológico floral en tonos pastel.png" width="100%" alt="Coffxi - Soft Botanical Tech Banner"/>
 
-# ¡Hola! Soy Ximena ♡
+# ¡Hola! Soy Ximena 
 
 ### Estudiante de Ingeniería en Informática | UPIICSA · IPN
 
