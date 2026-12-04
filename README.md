@@ -111,15 +111,9 @@ Cuento con formación académica en redes y experiencia práctica utilizando her
 
 ### Certificaciones e insignias
 
-<div align="center">
-
-<a href="[https://www.credly.com/badges/0987787c-97d5-4488-9b72-3494c22ce082/public_url](https://www.credly.com/badges/0987787c-97d5-4488-9b72-3494c22ce082/public_url)">
-<img src="[https://img.shields.io/badge/Cisco-Networking%20Basics-D1739B?style=for-the-badge&logo=cisco&logoColor=white](https://img.shields.io/badge/Cisco-Networking%20Basics-D1739B?style=for-the-badge\&logo=cisco\&logoColor=white)" alt="Cisco Networking Basics"/>
-</a>
-
 **Networking Basics — Cisco**
 
-[Ver insignia en Credly](https://www.credly.com/badges/0987787c-97d5-4488-9b72-3494c22ce082/public_url)
+[Ver insignia en Credly](https://www.credly.com/users/ximena-cano-lopez)
 
 </div>
 
@@ -232,26 +226,6 @@ Proyecto académico desarrollado en Kotlin.
 
 ---
 
-## 📊 GitHub Statistics
-
-<div align="center">
-
-### Profile Statistics
-
-<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=coffxi&show_icons=true&hide_border=true&bg_color=F1E8C1&title_color=BD5D5E&text_color=68743D&icon_color=D1739B&rank_icon=github](https://github-readme-stats.vercel.app/api?username=coffxi\&show_icons=true\&hide_border=true\&bg_color=F1E8C1\&title_color=BD5D5E\&text_color=68743D\&icon_color=D1739B\&rank_icon=github)" alt="GitHub Statistics"/>
-
-<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=coffxi&layout=compact&hide_border=true&bg_color=F1E8C1&title_color=BD5D5E&text_color=68743D](https://github-readme-stats.vercel.app/api/top-langs/?username=coffxi\&layout=compact\&hide_border=true\&bg_color=F1E8C1\&title_color=BD5D5E\&text_color=68743D)" alt="Most Used Languages"/>
-
-### Contribution Streak
-
-<img width="75%" src="[https://github-readme-streak-stats.herokuapp.com/?user=coffxi&hide_border=true&background=F1E8C1&ring=D1739B&fire=BD5D5E&currStreakLabel=A2AD61&sideLabels=68743D&currStreakNum=68743D&sideNums=68743D&dates=806B59](https://github-readme-streak-stats.herokuapp.com/?user=coffxi\&hide_border=true\&background=F1E8C1\&ring=D1739B\&fire=BD5D5E\&currStreakLabel=A2AD61\&sideLabels=68743D\&currStreakNum=68743D\&sideNums=68743D\&dates=806B59)" alt="GitHub Contribution Streak"/>
-
-### Contribution Activity
-
-<img width="100%" src="[https://github-readme-activity-graph.vercel.app/graph?username=coffxi&bg_color=F1E8C1&color=68743D&line=D1739B&point=BD5D5E&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=coffxi\&bg_color=F1E8C1\&color=68743D\&line=D1739B\&point=BD5D5E\&area=true\&hide_border=true)" alt="GitHub Contribution Activity Graph"/>
-
-</div>
-
 ## 💌 Let's Connect
 
 Estoy abierta a aprender, compartir conocimientos y colaborar en proyectos que representen nuevos retos y oportunidades de crecimiento.
@@ -269,14 +243,6 @@ Estoy abierta a aprender, compartir conocimientos y colaborar en proyectos que r
 </a>
 
 <br/>
-
-**LinkedIn:** [ximena-cano-lopez](https://www.linkedin.com/in/ximena-cano-lopez-214266454/)
-
-**Email:** [ximenacanolopez040@gmail.com](mailto:ximenacanolopez040@gmail.com)
-
-**Teléfono:** [+52 55 2823 8686](tel:+525528238686)
-
-
 </div>
 
 
