@@ -1,4 +1,4 @@
-&#x20;\<div align="center">
+<div align="center">
 
 \<img src="Banner tecnológico floral en tonos pastel.png" width="100%" alt="Coffxi - Soft Botanical Tech Banner"/>
 
