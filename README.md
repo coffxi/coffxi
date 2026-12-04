@@ -1,6 +1,5 @@
 <div align="center">
-
-\<img src="Banner tecnológico floral en tonos pastel.png" width="100%" alt="Coffxi - Soft Botanical Tech Banner"/>
+<img src="Banner tecnológico floral en tonos pastel.png" width="100%" alt="Coffxi - Soft Botanical Tech Banner"/>
 
 # ¡Hola! Soy Ximena
 
@@ -10,12 +9,7 @@
 
 Desarrollando ideas, aprendiendo tecnologías y creando soluciones, una línea de código a la vez.
 
-
-
-\
-
-
-\</div>
+</div>
 
 ---
 
@@ -48,8 +42,6 @@ Me considero una persona creativa, curiosa y comprometida con el aprendizaje con
 
 
 
-\
-
 
 ---
 
@@ -59,7 +51,7 @@ Me considero una persona creativa, curiosa y comprometida con el aprendizaje con
 
 Una de mis áreas favoritas es el desarrollo frontend. Disfruto trabajar con la estructura, los estilos y la interactividad de las aplicaciones web, buscando combinar funcionalidad y diseño.
 
-\<p> \<img src="[https://skillicons.dev/icons?i=html,css,js&theme=light](https://skillicons.dev/icons?i=html,css,js\&theme=light)" alt="HTML CSS JavaScript"/> \</p>
+<p> \<img src="[https://skillicons.dev/icons?i=html,css,js&theme=light](https://skillicons.dev/icons?i=html,css,js\&theme=light)" alt="HTML CSS JavaScript"/> \</p>
 
 ### Programming Languages
 
