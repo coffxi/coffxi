@@ -52,15 +52,30 @@ Me considero una persona creativa, curiosa y comprometida con el aprendizaje con
 
 Una de mis áreas favoritas es el desarrollo frontend. Disfruto trabajar con la estructura, los estilos y la interactividad de las aplicaciones web, buscando combinar funcionalidad y diseño.
 
-<p> <img src="[https://skillicons.dev/icons?i=html,css,js&theme=light](https://skillicons.dev/icons?i=html,css,js\&theme=light)" alt="HTML CSS JavaScript"/> \</p>
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+</p>
 
 ### Programming Languages
 
-<p> <img src="[https://skillicons.dev/icons?i=c,cpp,java,python,kotlin,php&theme=light](https://skillicons.dev/icons?i=c,cpp,java,python,kotlin,php\&theme=light)" alt="C C++ Java Python Kotlin PHP"/> </p>
+<p>
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black"/>
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"/>
+</p>
 
 ### Databases & Embedded Development
 
-<p> <img src="[https://skillicons.dev/icons?i=mysql,sqlite,arduino&theme=light](https://skillicons.dev/icons?i=mysql,sqlite,arduino\&theme=light)" alt="MySQL SQLite Arduino"/> </p>
+<p>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white"/>
+</p>
 
 ---
 
@@ -69,22 +84,29 @@ Una de mis áreas favoritas es el desarrollo frontend. Disfruto trabajar con la 
 ### Development Environments
 
 <p>
-<img src="[https://skillicons.dev/icons?i=vscode,visualstudio,androidstudio,arduino&theme=light](https://skillicons.dev/icons?i=vscode,visualstudio,androidstudio,arduino\&theme=light)" alt="Development Environments"/>
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Arduino_IDE-00979D?style=for-the-badge&logo=arduino&logoColor=white"/>
 </p>
 
-
-
 ### Design & Productivity
+
 <p>
-<img src="[https://skillicons.dev/icons?i=figma,canva&theme=light](https://skillicons.dev/icons?i=figma,canva\&theme=light)" alt="Figma and Canva"/>
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white"/>
 </p>
 
 ### Development & Version Control
+
 <p>
-<img src="[https://skillicons.dev/icons?i=git,github,postman&theme=light](https://skillicons.dev/icons?i=git,github,postman\&theme=light)" alt="Git GitHub Postman"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
 </p>
 
 ---
+
 
 ## 📚 Technical Foundations
 
