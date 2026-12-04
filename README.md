@@ -2,13 +2,14 @@
 
 \<img src="Banner tecnológico floral en tonos pastel.png" width="100%" alt="Coffxi - Soft Botanical Tech Banner"/>
 
-# Ximena | coffxi
+# ¡Hola! Soy Ximena
 
-### Ingeniería en Informática · UPIICSA · IPN
+### Estudiante de Ingeniería en Informática | UPIICSA · IPN
 
 **Frontend Developer | Aspiring Full Stack Developer**
 
-Diseñando interfaces, desarrollando ideas y convirtiendo código en experiencias digitales.
+Desarrollando ideas, aprendiendo tecnologías y creando soluciones, una línea de código a la vez.
+
 
 
 \
@@ -18,30 +19,29 @@ Diseñando interfaces, desarrollando ideas y convirtiendo código en experiencia
 
 ---
 
-## 01. About Me
+## 🌷 Sobre mí | About Me
 
-Soy Ximena, estudiante de **Ingeniería en Informática en UPIICSA (IPN)**, interesada en el desarrollo de software, las tecnologías web y el diseño de experiencias digitales.
+¡Hola! Soy Ximena, estudiante de **Ingeniería en Informática en UPIICSA (IPN)**.
 
-Disfruto especialmente el **desarrollo web y frontend**. Me gusta construir interfaces, experimentar con estilos, trabajar en la estructura visual de las aplicaciones y encontrar formas de combinar funcionalidad con una buena experiencia de usuario.
+Disfruto explorar el mundo de la programación, desarrollar soluciones tecnológicas y transformar ideas en proyectos funcionales. Me interesa especialmente el **desarrollo web y frontend**, ya que disfruto construir interfaces, experimentar con estilos y combinar la lógica de programación con el diseño para crear experiencias digitales atractivas e intuitivas.
 
 He trabajado con diferentes lenguajes de programación, tecnologías web, bases de datos y herramientas de desarrollo. También he explorado áreas como redes, IoT y desarrollo de aplicaciones móviles.
 
-Me considero una persona creativa, curiosa y comprometida con el aprendizaje continuo. Me motiva transformar ideas en proyectos funcionales y seguir desarrollando mis habilidades técnicas.
+Me considero una persona creativa, curiosa y comprometida con el aprendizaje continuo. Me motiva enfrentar nuevos retos, investigar cómo funcionan las tecnologías y encontrar nuevas formas de convertir ideas en soluciones.
 
-- Ingeniería en Informática — UPIICSA, IPN.
-- Interés y experiencia en desarrollo Frontend.
-- Conocimientos de HTML, CSS y JavaScript.
-- Fundamentos de bases de datos y SQL.
-- Formación complementaria en redes y Cisco.
-- Exploración de tecnologías IoT y desarrollo móvil.
-- Objetivo profesional: convertirme en Full Stack Developer.
+- Estudiante de Ingeniería en Informática.
+- Interesada en el desarrollo web y de software.
+- Experiencia trabajando con HTML, CSS y JavaScript.
+- Conocimientos de bases de datos y SQL.
+- Formación académica en redes y tecnologías IoT.
+- Interés en diseño de interfaces y experiencia de usuario.
+- En constante aprendizaje y crecimiento profesional.
 
-> "El código es una forma de transformar la imaginación en realidad. Siempre hay algo nuevo por aprender, construir y mejorar."
+> *"Cada línea de código es una oportunidad para convertir una idea en algo extraordinario. No se trata de saberlo todo, sino de nunca dejar de aprender."* ♡
 
 ---
 
-## 02. Areas of Interest
-
+## 🌿 Áreas de interés | Areas of Interest
 
 
 
@@ -53,11 +53,11 @@ Me considero una persona creativa, curiosa y comprometida con el aprendizaje con
 
 ---
 
-## 03. Tech Stack
+## 💻 Tech Stack
 
 ### Frontend Development
 
-Mi área de mayor interés es el desarrollo de interfaces web. Disfruto trabajar con estructura, estilos, interactividad y experiencia de usuario.
+Una de mis áreas favoritas es el desarrollo frontend. Disfruto trabajar con la estructura, los estilos y la interactividad de las aplicaciones web, buscando combinar funcionalidad y diseño.
 
 \<p> \<img src="[https://skillicons.dev/icons?i=html,css,js&theme=light](https://skillicons.dev/icons?i=html,css,js\&theme=light)" alt="HTML CSS JavaScript"/> \</p>
 
@@ -67,132 +67,142 @@ Mi área de mayor interés es el desarrollo de interfaces web. Disfruto trabajar
 
 ### Databases & Embedded Development
 
-\<p> \<img src="[https://skillicons.dev/icons?i=mysql,sqlite,arduino&theme=light](https://skillicons.dev/icons?i=mysql,sqlite,arduino\&theme=light)" alt="Database and Arduino technologies"/> \</p>
+\<p> \<img src="[https://skillicons.dev/icons?i=mysql,sqlite,arduino&theme=light](https://skillicons.dev/icons?i=mysql,sqlite,arduino\&theme=light)" alt="MySQL SQLite Arduino"/> \</p>
 
 ---
 
-## 04. Development Tools
+## 🛠️ IDEs & Developer Tools
 
-### IDEs & Development Environments
+### Development Environments
 
-\<p> \<img src="[https://skillicons.dev/icons?i=vscode,visualstudio,androidstudio,arduino&theme=light](https://skillicons.dev/icons?i=vscode,visualstudio,androidstudio,arduino\&theme=light)" alt="Development environments"/> \</p>
-
-### Design & UI/UX
-
-\<p> \<img src="[https://skillicons.dev/icons?i=figma,canva&theme=light](https://skillicons.dev/icons?i=figma,canva\&theme=light)" alt="Design tools"/> \</p>
-
-### Developer Tools & Version Control
-
-\<p> \<img src="[https://skillicons.dev/icons?i=git,github,postman&theme=light](https://skillicons.dev/icons?i=git,github,postman\&theme=light)" alt="Developer tools"/> \</p>
-
-### Networking
+\<p>
+\<img src="[https://skillicons.dev/icons?i=vscode,visualstudio,androidstudio,arduino&theme=light](https://skillicons.dev/icons?i=vscode,visualstudio,androidstudio,arduino\&theme=light)" alt="Development Environments"/>
+\</p>
 
 
+
+### Design & Productivity
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=figma,canva&theme=light](https://skillicons.dev/icons?i=figma,canva\&theme=light)" alt="Figma and Canva"/>
+\</p>
+
+### Development & Version Control
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=git,github,postman&theme=light](https://skillicons.dev/icons?i=git,github,postman\&theme=light)" alt="Git GitHub Postman"/>
+\</p>
 
 ---
 
-## 05. Technical Foundations
+## 📚 Technical Foundations
 
 - **Frontend Development:** estructura, estilos e interactividad de interfaces web.
 - **Data Structures:** fundamentos de estructuras de datos.
 - **Algorithms:** lógica, diseño y análisis de algoritmos.
-- **Object-Oriented Programming:** programación orientada a objetos.
+- **Object-Oriented Programming:** programación orientada a objetos (POO).
+- **Java Programming:** fundamentos de programación y desarrollo con Java.
 - **Database Fundamentals:** diseño y manejo de bases de datos relacionales.
 - **SQL:** consultas y manipulación de información.
-- **Problem Solving:** análisis y resolución de problemas.
+- **Problem Solving:** análisis y resolución de problemas mediante programación.
 - **Networking Fundamentals:** conceptos básicos de redes de computadoras.
 
 ---
 
-## 06. Networking & Cisco
+## 🌐 Networking & Cisco
 
-Durante mi formación académica he desarrollado conocimientos fundamentales sobre redes y comunicación entre dispositivos.
+Cuento con formación académica en redes y experiencia práctica utilizando herramientas de simulación.
 
 - Fundamentos de redes de computadoras.
 - Simulación y configuración de redes.
 - Manejo de Cisco Packet Tracer.
-- Formación complementaria mediante Cisco Networking Academy.
+- Formación complementaria mediante cursos de Cisco Networking Academy.
 
-### Credentials
+### Certificaciones e insignias
 
 \<div align="center">
 
-\<a href="[https://www.credly.com/badges/0987787c-97d5-4488-9b72-3494c22ce082/public_url](https://www.credly.com/badges/0987787c-97d5-4488-9b72-3494c22ce082/public_url)"> \<img src="[https://img.shields.io/badge/Cisco-Networking%20Basics-D1739B?style=for-the-badge&logo=cisco&logoColor=white](https://img.shields.io/badge/Cisco-Networking%20Basics-D1739B?style=for-the-badge\&logo=cisco\&logoColor=white)" alt="Cisco Networking Basics"/> \</a>
+\<a href="[https://www.credly.com/badges/0987787c-97d5-4488-9b72-3494c22ce082/public_url](https://www.credly.com/badges/0987787c-97d5-4488-9b72-3494c22ce082/public_url)">
+\<img src="[https://img.shields.io/badge/Cisco-Networking%20Basics-D1739B?style=for-the-badge&logo=cisco&logoColor=white](https://img.shields.io/badge/Cisco-Networking%20Basics-D1739B?style=for-the-badge\&logo=cisco\&logoColor=white)" alt="Cisco Networking Basics"/>
+\</a>
 
 **Networking Basics — Cisco**
 
-[View credential on Credly](https://www.credly.com/badges/0987787c-97d5-4488-9b72-3494c22ce082/public_url)
+[Ver insignia en Credly](https://www.credly.com/badges/0987787c-97d5-4488-9b72-3494c22ce082/public_url)
 
 \</div>
 
 ---
 
-## 07. Soft Skills
+## 🧠 Soft Skills | Habilidades blandas
 
-- **Analytical Thinking:** análisis y pensamiento lógico.
-- **Problem Solving:** búsqueda de soluciones ante nuevos retos.
-- **Creativity:** desarrollo de ideas y propuestas.
-- **Continuous Learning:** aprendizaje e investigación autónoma.
-- **Adaptability:** disposición para explorar nuevas tecnologías.
-- **Teamwork:** colaboración y comunicación.
-- **Organization:** planificación y seguimiento de actividades.
-- **Attention to Detail:** cuidado de la funcionalidad y presentación.
+Además de mis conocimientos técnicos, considero importante desarrollar habilidades que contribuyan al trabajo individual y colaborativo.
 
----
-
-## 08. Languages
-
-| Language | Proficiency  |
-| -------- | ------------ |
-| Spanish  | Native       |
-| English  | Intermediate |
+- **Pensamiento analítico:** analizar situaciones y plantear soluciones estructuradas.
+- **Resolución de problemas:** buscar alternativas ante diferentes retos.
+- **Creatividad:** proponer ideas y explorar distintas formas de desarrollar soluciones.
+- **Aprendizaje continuo:** disposición para investigar y adquirir nuevos conocimientos.
+- **Adaptabilidad:** interés por explorar nuevas tecnologías y herramientas.
+- **Trabajo en equipo:** colaborar, compartir ideas y aprender de otras personas.
+- **Organización:** planificación y seguimiento de actividades.
+- **Atención al detalle:** cuidar tanto la funcionalidad como la presentación de los proyectos.
 
 ---
 
-## 09. Currently Learning
+## 🌎 Languages | Idiomas
+
+| Idioma  | Nivel      |
+| ------- | ---------- |
+| Español | Nativo     |
+| Inglés  | Intermedio |
+
+---
+
+## 🌱 Currently Learning & Goals
 
 Actualmente estoy enfocando mi aprendizaje en:
 
 - Desarrollo web y tecnologías Frontend.
 - HTML, CSS y JavaScript.
-- Diseño de interfaces y UI/UX.
+- Diseño y construcción de interfaces.
+- UI/UX y experiencia de usuario.
 - Desarrollo de aplicaciones móviles.
 - Integración de bases de datos.
-- Fundamentos de Backend.
-- Arquitectura y desarrollo de aplicaciones.
+- Fundamentos de desarrollo Backend.
+- Arquitectura y desarrollo de aplicaciones completas.
 
-### Professional Goals
+### 🎯 My Goal
 
-Mi objetivo es convertirme en **Full Stack Developer**, fortaleciendo mis conocimientos de Frontend y profundizando en Backend, APIs, bases de datos y arquitectura de aplicaciones.
+Convertirme en **Full Stack Developer**, desarrollando habilidades tanto en Frontend como en Backend, comprendiendo cómo se conectan las distintas partes de una aplicación y construyendo soluciones completas, funcionales y bien estructuradas.
 
-Busco desarrollar soluciones completas, combinando interfaces intuitivas, funcionalidad y una buena estructura técnica.
-
-También me interesa continuar explorando IoT e inteligencia artificial.
+También quiero continuar explorando tecnologías como IoT e inteligencia artificial, ampliando mis conocimientos y posibilidades dentro del desarrollo de software.
 
 ---
 
-## 10. Featured Projects
+## 🚀 Featured Projects | Proyectos destacados
 
-Proyectos académicos y personales en los que he puesto en práctica mis conocimientos y explorado diferentes tecnologías.
+Aquí encontrarás algunos de mis proyectos académicos y personales. Cada uno representa una oportunidad para poner en práctica mis conocimientos, experimentar con tecnologías y seguir desarrollando mis habilidades.
 
 \<table> \<tr> \<td width="50%">
 
 ### Xide Planner
 
-Aplicación móvil enfocada en la creación de un planificador.
+Proyecto de programación móvil enfocado en la creación de un planificador.
+
+
+
+\</td> \<td width="50%">
+
+### Aceler-metro
+
+Aplicación de acelerómetro con una temática de batalla.
 
 
 
 \</td>
+\</tr>
+\<tr>
 \<td width="50%">
-
-### Aceler-metro
-
-Aplicación de acelerómetro con temática de batalla.
-
-
-
-\</td> \</tr> \<tr> \<td width="50%">
 
 ### Reloj Locutor
 
@@ -205,7 +215,7 @@ Aplicación que permite escuchar la hora.
 
 ### Dialogos
 
-Proyecto académico desarrollado con Kotlin.
+Proyecto académico desarrollado utilizando Kotlin.
 
 
 
@@ -216,7 +226,7 @@ Proyecto académico desarrollado con Kotlin.
 
 ### Ejercicio Base de Datos
 
-Práctica académica sobre entidades y bases de datos.
+Práctica académica sobre el manejo de entidades y bases de datos.
 
 
 
@@ -229,11 +239,13 @@ Proyecto académico desarrollado en Kotlin.
 
 
 
-\</td> \</tr> \</table>
+\</td>
+\</tr>
+\</table>
 
 ---
 
-## 11. GitHub Analytics
+## 📊 GitHub Statistics
 
 \<div align="center">
 
@@ -255,13 +267,14 @@ Proyecto académico desarrollado en Kotlin.
 
 ---
 
-## 12. Contact
+## 💌 Let's Connect
 
-Estoy abierta a compartir conocimientos, colaborar en proyectos y conectar con personas interesadas en el desarrollo de software y la tecnología.
+Estoy abierta a aprender, compartir conocimientos y colaborar en proyectos que representen nuevos retos y oportunidades de crecimiento.
 
 \<div align="center">
 
-\
+
+
 
 
 \</div>
@@ -272,6 +285,6 @@ Estoy abierta a compartir conocimientos, colaborar en proyectos y conectar con p
 
 *Curiosity inspires. Creativity builds. Code brings ideas to life.*
 
-**coffxi · Built with curiosity and creativity.**
+**Made with ♡ by coffxi**
 
 \</div>
